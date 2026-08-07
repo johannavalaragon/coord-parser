@@ -16,7 +16,7 @@ To compile and run this project locally, ensure you have a C compiler (like GCC)
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/johannavalaragon/coord-parser.git](https://github.com/johannavalaragon/coord-parser.git)
+   git clone https://github.com/johannavalaragon/coord-parser.git
    cd coord-parser
    ```
 2. Compile the source code:
